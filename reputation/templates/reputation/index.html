@@ -1,8 +1,52 @@
 {% extends "reputation/base.html" %}
 
-{% block page_content %}
-    <h2>Welcome to FairTeam</h2>
-    <p>The fair way to manage group projects and reputation.</p>
-    <p><a href="/dashboard/">Go to My Dashboard</a></p>
+{% block title %}Home - FairTeam{% endblock %}
 
+{% block page_content %}
+<div class="row align-items-center mb-5">
+    <div class="col-lg-7">
+        <h1 class="display-4 fw-bold text-dark lh-1 mb-3">Fairness in Every <span class="text-primary">Group Project</span></h1>
+        <p class="lead text-secondary">
+            Track contributions, manage reputation scores, and ensure every team member gets the credit they deserve.
+            Transparent. Fair. Efficient.
+        </p>
+        <div class="d-grid gap-2 d-md-flex justify-content-md-start mt-4">
+            <a href="{% url 'dashboard' %}" class="btn btn-primary btn-lg px-4 me-md-2">Go to Dashboard</a>
+            <a href="{% url 'project_detail' %}" class="btn btn-outline-secondary btn-lg px-4">View Demo Project</a>
+        </div>
+    </div>
+    <div class="col-lg-5 d-none d-lg-block text-center">
+        <i class="bi bi-people-fill text-primary" style="font-size: 10rem; opacity: 0.8;"></i>
+    </div>
+</div>
+
+<div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+    <div class="col">
+        <div class="card h-100 p-4">
+            <div class="d-inline-flex align-items-center justify-content-center bg-primary bg-opacity-10 text-primary fs-2 mb-3 rounded-3" style="width: 3rem; height: 3rem;">
+                <i class="bi bi-graph-up-arrow"></i>
+            </div>
+            <h3 class="fs-4">Track Progress</h3>
+            <p>Monitor your reputation score based on real-time task completion and peer reviews.</p>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card h-100 p-4">
+            <div class="d-inline-flex align-items-center justify-content-center bg-success bg-opacity-10 text-success fs-2 mb-3 rounded-3" style="width: 3rem; height: 3rem;">
+                <i class="bi bi-check-circle"></i>
+            </div>
+            <h3 class="fs-4">Fair Grading</h3>
+            <p>Ensure that grades reflect actual effort. No more free riders in your group projects.</p>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card h-100 p-4">
+            <div class="d-inline-flex align-items-center justify-content-center bg-warning bg-opacity-10 text-warning fs-2 mb-3 rounded-3" style="width: 3rem; height: 3rem;">
+                <i class="bi bi-shield-lock"></i>
+            </div>
+            <h3 class="fs-4">Secure & Private</h3>
+            <p>Your data and reputation logs are stored securely and accessible only to authorized members.</p>
+        </div>
+    </div>
+</div>
 {% endblock page_content %}

@@ -9,7 +9,7 @@ from .models import Project, ReputationLog
 class ProjectAdmin(admin.ModelAdmin):
     """Admin view for the Project model."""
     list_display = ('title', 'start_date')
-    search_fields = ('title',)
+    search_fields = ('title','description')
 
 @admin.register(ReputationLog)
 class ReputationLogAdmin(admin.ModelAdmin):
