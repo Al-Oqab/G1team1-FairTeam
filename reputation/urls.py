@@ -10,4 +10,7 @@ urlpatterns = [
 
     # Project details page
     path('project/', views.ProjectDetailView.as_view(), name='project_detail'),
+
+    # Login page
+    path('login/', views.LoginView.as_view(), name='login'),
 ]

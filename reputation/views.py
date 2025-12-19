@@ -14,3 +14,7 @@ class DashboardView(TemplateView):
 # 3. Project Detail Page
 class ProjectDetailView(TemplateView):
     template_name = "reputation/project_detail.html"
+
+# 4. Login Page
+class LoginView(TemplateView):
+    template_name = "reputation/login.html"
